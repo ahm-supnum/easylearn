@@ -1,0 +1,375 @@
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f8f8;
+    color: #252525;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #222;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #777;
+    transform: translateY(-3px);
+}
+
+#language {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ===== HERO ===== */
+.hero {
+    min-height: 420px;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #fff, #ededed);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e8e8e8;
+    padding: 10px 18px;
+    border-radius: 25px;
+    color: #444;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #292929;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #555;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #0002;
+}
+
+/* ===== HERO IMAGE AREA ===== */
+.hero-image {
+    width: 380px;
+    height: 260px;
+    background: #e5e5e5;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px #0001;
+    transition: 0.4s;
+}
+
+.hero-image:hover {
+    transform: scale(1.04) rotate(1deg);
+}
+
+.code-icon {
+    font-size: 85px;
+    font-weight: bold;
+    color: #444;
+}
+
+.hero-image h3 {
+    margin: 10px;
+}
+
+.hero-image p {
+    margin: 0;
+}
+
+/* ===== COURSES ===== */
+.courses {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.courses > h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.courses > p {
+    color: #777;
+    margin-bottom: 45px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: left;
+    border: 1px solid #eee;
+    transition: 0.35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px #0002;
+}
+
+.course-card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #666;
+    line-height: 1.6;
+    min-height: 50px;
+}
+
+.course-card button {
+    margin-top: 25px;
+    padding: 12px 22px;
+    border-radius: 9px;
+    background: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HTML - ORANGE */
+.html {
+    border-top: 5px solid #e44d26;
+}
+
+.html h3 {
+    color: #e44d26;
+}
+
+.html button {
+    border: 2px solid #e44d26;
+    color: #e44d26;
+}
+
+.html button:hover {
+    background: #e44d26;
+    color: white;
+}
+
+/* CSS - BLUE */
+.css {
+    border-top: 5px solid #1572b6;
+}
+
+.css h3 {
+    color: #1572b6;
+}
+
+.css button {
+    border: 2px solid #1572b6;
+    color: #1572b6;
+}
+
+.css button:hover {
+    background: #1572b6;
+    color: white;
+}
+
+/* JAVASCRIPT - YELLOW */
+.javascript {
+    border-top: 5px solid #e0b800;
+}
+
+.javascript h3 {
+    color: #b18c00;
+}
+
+.javascript button {
+    border: 2px solid #e0b800;
+    color: #9b7900;
+}
+
+.javascript button:hover {
+    background: #f0db4f;
+    color: #222;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    text-align: center;
+    padding: 55px 20px;
+    background: #eeeeee;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #252525;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 850px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}/* ===== LESSONS SECTION ===== */
+
+.lessons {
+    display: none;
+    padding: 60px 8%;
+    background: #f5f5f5;
+    scroll-margin-top: 90px;
+}
+
+.lessons > h2 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+    color: #252525;
+}
+
+.lesson-card {
+    background: white;
+    padding: 28px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 15px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.lesson-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.lesson-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.lesson-card pre {
+    background: #252525;
+    color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.lesson-card code {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .lessons {
+        padding: 40px 5%;
+    }
+
+    .lesson-card {
+        padding: 20px;
+    }
+}

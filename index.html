@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyLearn - Learn Programming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <h1 class="logo">🎓 EasyLearn</h1>
+
+        <nav>
+            <a href="#home" data-i18n="home">Accueil</a>
+            <a href="#courses" data-i18n="courses">Cours</a>
+            <a href="#about" data-i18n="about">À propos</a>
+        </nav>
+
+        <select id="language">
+            <option value="fr">🇫🇷 Français</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="ar">🇸🇦 العربية</option>
+        </select>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tag">Learning Platform</span>
+
+            <h2 data-i18n="heroTitle">
+                Apprenez la programmation facilement
+            </h2>
+
+            <p data-i18n="heroText">
+                Découvrez nos cours interactifs et développez
+                vos compétences pas à pas.
+            </p>
+
+            <a href="#courses" class="main-btn" data-i18n="start">
+                Commencer maintenant
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <div class="code-icon"> &lt;/&gt; </div>
+            <h3>Learn. Practice. Grow.</h3>
+            <p>HTML • CSS • JavaScript</p>
+        </div>
+
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses">
+
+        <h2 data-i18n="ourCourses">Nos Cours</h2>
+
+        <p data-i18n="courseSubtitle">
+            Choisissez un cours et commencez à apprendre.
+        </p>
+
+        <div class="course-container">
+
+            <div class="course-card html">
+                <h3>HTML</h3>
+                <p data-i18n="htmlDesc">
+                    Apprenez à structurer vos pages web.
+                </p>
+                <button data-course="html" data-i18n="learn">
+                    Commencer →
+                </button>
+            </div>
+
+            <div class="course-card css">
+                <h3>CSS</h3>
+                <p data-i18n="cssDesc">
+                    Découvrez le style et le design web.
+                </p>
+                <button data-course="css" data-i18n="learn">
+                    Commencer →
+                </button>
+            </div>
+
+            <div class="course-card javascript">
+                <h3>JavaScript</h3>
+                <p data-i18n="jsDesc">
+                    Rendez vos sites interactifs.
+                </p>
+                <button data-course="javascript" data-i18n="learn">
+                    Commencer →
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+    <section id="lessonSection" class="lessons"></section>
+
+    <section id="about" class="about">
+        <h2 data-i18n="aboutTitle">À propos de EasyLearn</h2>
+        <p data-i18n="aboutText">
+            Une plateforme simple pour apprendre la programmation.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 EasyLearn - All Rights Reserved</p>
+    </footer>
+
+    <script src="courses.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
